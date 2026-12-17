@@ -1,5 +1,7 @@
 # RelayGraph Auditor
 
+**NTLM relay attack surface audit — map every SMB, LDAP and AD CS (ESC8) relay path offline and get the minimum remediation set that closes them.**
+
 **Offline NTLM relay surface & relay-path graph auditor** — by Priyanshu Kumar Thakur.
 
 NTLM relay is still one of the fastest routes from a foothold to domain
@@ -105,6 +107,14 @@ python3 -m unittest discover -s tests -v   # 31 tests, stdlib only
 Defensive auditing of your own (or authorised) environment's exported
 configuration. The tool performs no network activity and contains no relay
 or coercion implementation.
+
+## Who is this for
+
+Pentesters scoping relay risk without sending traffic, and Windows/AD defenders deciding where to enforce SMB signing, LDAP channel binding and EPA first.
+
+**Keywords:** NTLM relay, SMB signing, LDAP channel binding, AD CS ESC8, EPA extended protection, relay attack paths, Active Directory hardening, network security audit.
+
+Built by Priyanshu Kumar Thakur — https://gravion-ux.github.io/portfolio/
 
 ## License
 
