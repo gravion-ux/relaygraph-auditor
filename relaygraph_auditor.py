@@ -25,9 +25,8 @@ import json
 import re
 import sys
 from dataclasses import dataclass, field, asdict
-from itertools import combinations
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 # ---------------------------------------------------------------- model
 
